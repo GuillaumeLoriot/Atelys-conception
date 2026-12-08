@@ -6876,7 +6876,7 @@
 								"reference": {
 									"$ref": "AAAAAAGiVU+h28BOiYs="
 								},
-								"cardinality": "0..*"
+								"cardinality": "1..*"
 							}
 						},
 						{
@@ -8378,7 +8378,7 @@
 								"reference": {
 									"$ref": "AAAAAAGiVU+h28BOiYs="
 								},
-								"cardinality": "1..*"
+								"cardinality": "0..*"
 							}
 						}
 					],
