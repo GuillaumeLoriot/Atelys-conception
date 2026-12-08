@@ -640,6 +640,23 @@
 											"top": 431,
 											"width": 308,
 											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVTpy6cA18qw=",
+											"_parent": {
+												"$ref": "atelys-er-47"
+											},
+											"model": {
+												"$ref": "AAAAAAGiVTpy6cAyI4k="
+											},
+											"fillColor": "$slate4",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 1525,
+											"top": 446,
+											"width": 308,
+											"height": 13
 										}
 									],
 									"fillColor": "$slate4",
@@ -648,7 +665,7 @@
 									"left": 1520,
 									"top": 351,
 									"width": 318,
-									"height": 98
+									"height": 113
 								}
 							],
 							"fillColor": "$slate4",
@@ -657,7 +674,7 @@
 							"left": 1520,
 							"top": 328,
 							"width": 318,
-							"height": 121,
+							"height": 136,
 							"nameLabel": {
 								"$ref": "atelys-er-46"
 							},
@@ -1884,6 +1901,40 @@
 											"top": 320,
 											"width": 308,
 											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVSqD9r/xrr8=",
+											"_parent": {
+												"$ref": "atelys-er-171"
+											},
+											"model": {
+												"$ref": "AAAAAAGiVSqD9r/upcs="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 1053,
+											"top": 335,
+											"width": 308,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVU4JtcA/gac=",
+											"_parent": {
+												"$ref": "atelys-er-171"
+											},
+											"model": {
+												"$ref": "AAAAAAGiVU4Js8A8I6g="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 1053,
+											"top": 350,
+											"width": 308,
+											"height": 13
 										}
 									],
 									"fillColor": "$purple3",
@@ -1892,7 +1943,7 @@
 									"left": 1048,
 									"top": 255,
 									"width": 318,
-									"height": 83
+									"height": 113
 								}
 							],
 							"fillColor": "$purple3",
@@ -1901,7 +1952,7 @@
 							"left": 1048,
 							"top": 232,
 							"width": 318,
-							"height": 135,
+							"height": 136,
 							"nameLabel": {
 								"$ref": "atelys-er-170"
 							},
@@ -1994,6 +2045,23 @@
 											"top": 74,
 											"width": 308,
 											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVSne37/nip0=",
+											"_parent": {
+												"$ref": "atelys-er-185"
+											},
+											"model": {
+												"$ref": "AAAAAAGiVSne3r/kvjY="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 1053,
+											"top": 89,
+											"width": 308,
+											"height": 13
 										}
 									],
 									"fillColor": "$purple3",
@@ -2002,7 +2070,7 @@
 									"left": 1048,
 									"top": 39,
 									"width": 318,
-									"height": 53
+									"height": 68
 								}
 							],
 							"fillColor": "$purple3",
@@ -2550,6 +2618,23 @@
 											"top": 373,
 											"width": 308.26611328125,
 											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVSs+l7/7X4k=",
+											"_parent": {
+												"$ref": "atelys-er-195"
+											},
+											"model": {
+												"$ref": "AAAAAAGiVSs+lb/4PyU="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 597,
+											"top": 295,
+											"width": 308.26611328125,
+											"height": 13
 										}
 									],
 									"fillColor": "$purple3",
@@ -2558,7 +2643,7 @@
 									"left": 592,
 									"top": 183,
 									"width": 318.26611328125,
-									"height": 115
+									"height": 130
 								}
 							],
 							"fillColor": "$purple3",
@@ -2966,6 +3051,40 @@
 											"top": 241,
 											"width": 230,
 											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVSygL8ATRbU=",
+											"_parent": {
+												"$ref": "AAAAAAGiTKOrkbDNF7Y="
+											},
+											"model": {
+												"$ref": "AAAAAAGiVSygLcAQA04="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 181,
+											"top": 241,
+											"width": 230,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVS3FP8AdJxo=",
+											"_parent": {
+												"$ref": "AAAAAAGiTKOrkbDNF7Y="
+											},
+											"model": {
+												"$ref": "AAAAAAGiVS3FPcAa3gs="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 181,
+											"top": 256,
+											"width": 230,
+											"height": 13
 										}
 									],
 									"fillColor": "$purple3",
@@ -2974,7 +3093,7 @@
 									"left": 176,
 									"top": 191,
 									"width": 240,
-									"height": 53
+									"height": 83
 								}
 							],
 							"fillColor": "$purple3",
@@ -3097,7 +3216,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1172,
-									"top": 484,
+									"top": 485,
 									"width": 36.130859375,
 									"height": 13,
 									"alpha": 1.5707963267948966,
@@ -3134,7 +3253,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1190,
-									"top": 386,
+									"top": 387,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -3152,7 +3271,7 @@
 								"$ref": "atelys-er-5"
 							},
 							"lineStyle": 2,
-							"points": "1205:616;1205:367",
+							"points": "1205:616;1205:368",
 							"nameLabel": {
 								"$ref": "AAAAAAGiTV522LGwGwE="
 							},
@@ -4264,6 +4383,40 @@
 											"top": 528,
 											"width": 304.6796875,
 											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVSvvfsAJeuo=",
+											"_parent": {
+												"$ref": "AAAAAAGiT9zRJ+yy0kg="
+											},
+											"model": {
+												"$ref": "AAAAAAGiVSvvfcAGGmA="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 589,
+											"top": 543,
+											"width": 304.6796875,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVS6uz8ApIxs=",
+											"_parent": {
+												"$ref": "AAAAAAGiT9zRJ+yy0kg="
+											},
+											"model": {
+												"$ref": "AAAAAAGiVS6uzcAmJbY="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 589,
+											"top": 558,
+											"width": 304.6796875,
+											"height": 13
 										}
 									],
 									"fillColor": "$purple3",
@@ -4272,7 +4425,7 @@
 									"left": 584,
 									"top": 463,
 									"width": 314.6796875,
-									"height": 83
+									"height": 113
 								}
 							],
 							"fillColor": "$purple3",
@@ -4281,7 +4434,7 @@
 							"left": 584,
 							"top": 440,
 							"width": 314.6796875,
-							"height": 112,
+							"height": 144,
 							"nameLabel": {
 								"$ref": "AAAAAAGiT9zRJ+yx6Ec="
 							},
@@ -5206,92 +5359,6 @@
 						},
 						{
 							"_type": "ERDRelationshipView",
-							"_id": "AAAAAAGiURHYybKQ5G8=",
-							"_parent": {
-								"$ref": "atelys-er-3"
-							},
-							"model": {
-								"$ref": "AAAAAAGiURHYybKM3QE="
-							},
-							"subViews": [
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGiURHYybKR0q4=",
-									"_parent": {
-										"$ref": "AAAAAAGiURHYybKQ5G8="
-									},
-									"visible": false,
-									"font": "Arial;13;0",
-									"parentStyle": false,
-									"left": 2171,
-									"top": 485,
-									"width": 45.51904296875,
-									"height": 13,
-									"alpha": 1.5707963267948966,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "AAAAAAGiURHYybKQ5G8="
-									},
-									"edgePosition": 1
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGiURHYybKSKc8=",
-									"_parent": {
-										"$ref": "AAAAAAGiURHYybKQ5G8="
-									},
-									"font": "Arial;13;0",
-									"parentStyle": false,
-									"left": 2193,
-									"top": 347,
-									"height": 13,
-									"alpha": 0.5235987755982988,
-									"distance": 30,
-									"hostEdge": {
-										"$ref": "AAAAAAGiURHYybKQ5G8="
-									},
-									"edgePosition": 2
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGiURHYybKTw7c=",
-									"_parent": {
-										"$ref": "AAAAAAGiURHYybKQ5G8="
-									},
-									"font": "Arial;13;0",
-									"parentStyle": false,
-									"left": 2193,
-									"top": 624,
-									"height": 13,
-									"alpha": -0.5235987755982988,
-									"distance": 30,
-									"hostEdge": {
-										"$ref": "AAAAAAGiURHYybKQ5G8="
-									}
-								}
-							],
-							"font": "Arial;13;0",
-							"parentStyle": false,
-							"head": {
-								"$ref": "atelys-er-57"
-							},
-							"tail": {
-								"$ref": "AAAAAAGiURC7srJqqEs="
-							},
-							"lineStyle": 2,
-							"points": "2178:328;2178:656",
-							"nameLabel": {
-								"$ref": "AAAAAAGiURHYybKR0q4="
-							},
-							"tailNameLabel": {
-								"$ref": "AAAAAAGiURHYybKSKc8="
-							},
-							"headNameLabel": {
-								"$ref": "AAAAAAGiURHYybKTw7c="
-							}
-						},
-						{
-							"_type": "ERDRelationshipView",
 							"_id": "AAAAAAGiVMCUEQEsReM=",
 							"_parent": {
 								"$ref": "atelys-er-3"
@@ -5374,6 +5441,269 @@
 							},
 							"headNameLabel": {
 								"$ref": "AAAAAAGiVMCUEQEvm48="
+							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "AAAAAAGiVU+h28BQGhM=",
+							"_parent": {
+								"$ref": "atelys-er-3"
+							},
+							"model": {
+								"$ref": "AAAAAAGiVU+h28BOiYs="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiVU+h28BRu3k=",
+									"_parent": {
+										"$ref": "AAAAAAGiVU+h28BQGhM="
+									},
+									"fillColor": "$green3",
+									"font": "Arial;13;1",
+									"parentStyle": true,
+									"left": 2312,
+									"top": 397,
+									"width": 218.5888671875,
+									"height": 13,
+									"text": "MATERIAL_MACHINE"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "AAAAAAGiVU+h28BSn6U=",
+									"_parent": {
+										"$ref": "AAAAAAGiVU+h28BQGhM="
+									},
+									"model": {
+										"$ref": "AAAAAAGiVU+h28BOiYs="
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVVApHcBfSYE=",
+											"_parent": {
+												"$ref": "AAAAAAGiVU+h28BSn6U="
+											},
+											"model": {
+												"$ref": "AAAAAAGiVVApG8Bc6uY="
+											},
+											"fillColor": "$green3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 2317,
+											"top": 420,
+											"width": 208.5888671875,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVVE7NsBnFMg=",
+											"_parent": {
+												"$ref": "AAAAAAGiVU+h28BSn6U="
+											},
+											"model": {
+												"$ref": "AAAAAAGiVVE7M8BkS0U="
+											},
+											"fillColor": "$green3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 2317,
+											"top": 435,
+											"width": 208.5888671875,
+											"height": 13
+										}
+									],
+									"fillColor": "$green3",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 2312,
+									"top": 415,
+									"width": 218.5888671875,
+									"height": 38
+								}
+							],
+							"fillColor": "$green3",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 2312,
+							"top": 392,
+							"width": 218.5888671875,
+							"height": 200,
+							"nameLabel": {
+								"$ref": "AAAAAAGiVU+h28BRu3k="
+							},
+							"columnCompartment": {
+								"$ref": "AAAAAAGiVU+h28BSn6U="
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "AAAAAAGiVVOXIsBws60=",
+							"_parent": {
+								"$ref": "atelys-er-3"
+							},
+							"model": {
+								"$ref": "AAAAAAGiVVOXIsBsNR8="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiVVOXIsBxfkQ=",
+									"_parent": {
+										"$ref": "AAAAAAGiVVOXIsBws60="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 2423,
+									"top": 265,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiVVOXIsBws60="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiVVOXIsByf8w=",
+									"_parent": {
+										"$ref": "AAAAAAGiVVOXIsBws60="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 2297,
+									"top": 251,
+									"height": 13,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "AAAAAAGiVVOXIsBws60="
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiVVOXIsBzmb4=",
+									"_parent": {
+										"$ref": "AAAAAAGiVVOXIsBws60="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 2423,
+									"top": 360,
+									"height": 13,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "AAAAAAGiVVOXIsBws60="
+									}
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "AAAAAAGiVU+h28BQGhM="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiURC7srJqqEs="
+							},
+							"lineStyle": 2,
+							"points": "2272:272;2408:272;2408:392",
+							"nameLabel": {
+								"$ref": "AAAAAAGiVVOXIsBxfkQ="
+							},
+							"tailNameLabel": {
+								"$ref": "AAAAAAGiVVOXIsByf8w="
+							},
+							"headNameLabel": {
+								"$ref": "AAAAAAGiVVOXIsBzmb4="
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "AAAAAAGiVVQBgsB+gHE=",
+							"_parent": {
+								"$ref": "atelys-er-3"
+							},
+							"model": {
+								"$ref": "AAAAAAGiVVQBgsB6e5I="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiVVQBgsB/s/U=",
+									"_parent": {
+										"$ref": "AAAAAAGiVVQBgsB+gHE="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 2409,
+									"top": 729,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiVVQBgsB+gHE="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiVVQBgsCAKI0=",
+									"_parent": {
+										"$ref": "AAAAAAGiVVQBgsB+gHE="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 2303,
+									"top": 715,
+									"height": 13,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "AAAAAAGiVVQBgsB+gHE="
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiVVQBgsCBjKw=",
+									"_parent": {
+										"$ref": "AAAAAAGiVVQBgsB+gHE="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 2409,
+									"top": 611,
+									"height": 13,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "AAAAAAGiVVQBgsB+gHE="
+									}
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "AAAAAAGiVU+h28BQGhM="
+							},
+							"tail": {
+								"$ref": "atelys-er-57"
+							},
+							"lineStyle": 2,
+							"points": "2278:736;2424:736;2424:592",
+							"nameLabel": {
+								"$ref": "AAAAAAGiVVQBgsB/s/U="
+							},
+							"tailNameLabel": {
+								"$ref": "AAAAAAGiVVQBgsCAKI0="
+							},
+							"headNameLabel": {
+								"$ref": "AAAAAAGiVVQBgsCBjKw="
 							}
 						}
 					]
@@ -5965,6 +6295,17 @@
 							},
 							"name": "workshop_is_active",
 							"length": 0
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVTpy6cAyI4k=",
+							"_parent": {
+								"$ref": "atelys-er-44"
+							},
+							"name": "workshop_supervisor",
+							"length": 0,
+							"foreignKey": true,
+							"unique": true
 						}
 					]
 				},
@@ -6028,6 +6369,34 @@
 								},
 								"reference": {
 									"$ref": "AAAAAAGiUAjuvO0i80A="
+								},
+								"cardinality": "0..*"
+							}
+						},
+						{
+							"_type": "ERDRelationship",
+							"_id": "AAAAAAGiVVQBgsB6e5I=",
+							"_parent": {
+								"$ref": "atelys-er-56"
+							},
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "AAAAAAGiVVQBgsB77WE=",
+								"_parent": {
+									"$ref": "AAAAAAGiVVQBgsB6e5I="
+								},
+								"reference": {
+									"$ref": "atelys-er-56"
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "AAAAAAGiVVQBgsB8wrk=",
+								"_parent": {
+									"$ref": "AAAAAAGiVVQBgsB6e5I="
+								},
+								"reference": {
+									"$ref": "AAAAAAGiVU+h28BOiYs="
 								},
 								"cardinality": "0..*"
 							}
@@ -6638,6 +7007,25 @@
 								"$ref": "atelys-er-168"
 							},
 							"name": "project_created_at"
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVSqD9r/upcs=",
+							"_parent": {
+								"$ref": "atelys-er-168"
+							},
+							"name": "project_owner",
+							"length": 0,
+							"foreignKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVU4Js8A8I6g=",
+							"_parent": {
+								"$ref": "atelys-er-168"
+							},
+							"name": "project_id_workshop",
+							"length": 0
 						}
 					]
 				},
@@ -6676,6 +7064,16 @@
 							},
 							"name": "picture_created_at",
 							"length": 0
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVSne3r/kvjY=",
+							"_parent": {
+								"$ref": "atelys-er-182"
+							},
+							"name": "picture_id_project",
+							"length": 0,
+							"foreignKey": true
 						}
 					]
 				},
@@ -6989,6 +7387,16 @@
 							},
 							"name": "purchase canceled_by",
 							"length": 0
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVSs+lb/4PyU=",
+							"_parent": {
+								"$ref": "atelys-er-192"
+							},
+							"name": "purchase_id_project",
+							"length": 0,
+							"foreignKey": true
 						}
 					]
 				},
@@ -7138,6 +7546,26 @@
 							},
 							"name": "internal_note_written_by",
 							"length": 0
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVSygLcAQA04=",
+							"_parent": {
+								"$ref": "AAAAAAGiTKOrkbDJSpE="
+							},
+							"name": "internal_note_written_by",
+							"length": 0,
+							"foreignKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVS3FPcAa3gs=",
+							"_parent": {
+								"$ref": "AAAAAAGiTKOrkbDJSpE="
+							},
+							"name": "internal_note_id_purchase",
+							"length": 0,
+							"foreignKey": true
 						}
 					]
 				},
@@ -7212,6 +7640,26 @@
 							},
 							"name": "validation_stage_validator_role",
 							"length": 0
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVSvvfcAGGmA=",
+							"_parent": {
+								"$ref": "AAAAAAGiT9zRJuyuckE="
+							},
+							"name": "validation_stage_validator",
+							"length": 0,
+							"foreignKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVS6uzcAmJbY=",
+							"_parent": {
+								"$ref": "AAAAAAGiT9zRJuyuckE="
+							},
+							"name": "validation_stage_id_purchase",
+							"length": 0,
+							"foreignKey": true
 						}
 					]
 				},
@@ -7378,6 +7826,34 @@
 								},
 								"cardinality": "0..*"
 							}
+						},
+						{
+							"_type": "ERDRelationship",
+							"_id": "AAAAAAGiVVOXIsBsNR8=",
+							"_parent": {
+								"$ref": "AAAAAAGiURC7srJoiU4="
+							},
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "AAAAAAGiVVOXIsBtQQM=",
+								"_parent": {
+									"$ref": "AAAAAAGiVVOXIsBsNR8="
+								},
+								"reference": {
+									"$ref": "AAAAAAGiURC7srJoiU4="
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "AAAAAAGiVVOXIsBuDG4=",
+								"_parent": {
+									"$ref": "AAAAAAGiVVOXIsBsNR8="
+								},
+								"reference": {
+									"$ref": "AAAAAAGiVU+h28BOiYs="
+								},
+								"cardinality": "1..*"
+							}
 						}
 					],
 					"columns": [
@@ -7408,6 +7884,38 @@
 							},
 							"name": "material_description",
 							"length": 0
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "AAAAAAGiVU+h28BOiYs=",
+					"_parent": {
+						"$ref": "atelys-er-2"
+					},
+					"name": "MATERIAL_MACHINE",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVVApG8Bc6uY=",
+							"_parent": {
+								"$ref": "AAAAAAGiVU+h28BOiYs="
+							},
+							"name": "id_machine",
+							"length": 0,
+							"primaryKey": true,
+							"foreignKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVVE7M8BkS0U=",
+							"_parent": {
+								"$ref": "AAAAAAGiVU+h28BOiYs="
+							},
+							"name": "id_material",
+							"length": 0,
+							"primaryKey": true,
+							"foreignKey": true
 						}
 					]
 				}
