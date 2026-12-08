@@ -2801,6 +2801,23 @@
 										},
 										{
 											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVunrtca2y3o=",
+											"_parent": {
+												"$ref": "AAAAAAGiTKOrkbDNF7Y="
+											},
+											"model": {
+												"$ref": "AAAAAAGiVunrs8az9/8="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 181,
+											"top": 241,
+											"width": 230,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
 											"_id": "AAAAAAGiVSygL8ATRbU=",
 											"_parent": {
 												"$ref": "AAAAAAGiTKOrkbDNF7Y="
@@ -2812,7 +2829,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 181,
-											"top": 241,
+											"top": 256,
 											"width": 230,
 											"height": 13
 										},
@@ -2829,7 +2846,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 181,
-											"top": 256,
+											"top": 271,
 											"width": 230,
 											"height": 13
 										}
@@ -2840,7 +2857,7 @@
 									"left": 176,
 									"top": 191,
 									"width": 240,
-									"height": 83
+									"height": 98
 								}
 							],
 							"fillColor": "$purple3",
@@ -7635,6 +7652,15 @@
 								"$ref": "AAAAAAGiTKOrkbDJSpE="
 							},
 							"name": "internal_note_content",
+							"length": 0
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVunrs8az9/8=",
+							"_parent": {
+								"$ref": "AAAAAAGiTKOrkbDJSpE="
+							},
+							"name": "internal_note_author_role",
 							"length": 0
 						},
 						{

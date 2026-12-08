@@ -2939,6 +2939,23 @@
 											"top": 241,
 											"width": 230,
 											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiVtP07NyxOvI=",
+											"_parent": {
+												"$ref": "AAAAAAGiTKOrkbDNF7Y="
+											},
+											"model": {
+												"$ref": "AAAAAAGiVtP06tyuoLs="
+											},
+											"fillColor": "$purple3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 181,
+											"top": 241,
+											"width": 230,
+											"height": 13
 										}
 									],
 									"fillColor": "$purple3",
@@ -2947,7 +2964,7 @@
 									"left": 176,
 									"top": 191,
 									"width": 240,
-									"height": 53
+									"height": 68
 								}
 							],
 							"fillColor": "$purple3",
@@ -7372,6 +7389,15 @@
 								"$ref": "AAAAAAGiTKOrkbDJSpE="
 							},
 							"name": "internal_note_written_by",
+							"length": 0
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiVtP06tyuoLs=",
+							"_parent": {
+								"$ref": "AAAAAAGiTKOrkbDJSpE="
+							},
+							"name": "internal_note_author_role",
 							"length": 0
 						}
 					]
