@@ -41,7 +41,7 @@
 									"parentStyle": true,
 									"left": 1040,
 									"top": 621,
-									"width": 318.71044921875,
+									"width": 334.63037109375,
 									"height": 13,
 									"text": "USER"
 								},
@@ -69,7 +69,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 644,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -86,7 +86,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 659,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -103,7 +103,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 674,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -120,7 +120,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 689,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -137,7 +137,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 704,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -154,7 +154,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 719,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -171,7 +171,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 734,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -188,7 +188,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 749,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -205,7 +205,7 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 764,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -222,7 +222,24 @@
 											"parentStyle": true,
 											"left": 1045,
 											"top": 779,
-											"width": 308.71044921875,
+											"width": 324.63037109375,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiWfvIDCyTjjY=",
+											"_parent": {
+												"$ref": "atelys-er-7"
+											},
+											"model": {
+												"$ref": "AAAAAAGiWfvICyyQbNE="
+											},
+											"fillColor": "$cyan4",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 1045,
+											"top": 794,
+											"width": 324.63037109375,
 											"height": 13
 										},
 										{
@@ -238,8 +255,8 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 1045,
-											"top": 794,
-											"width": 308.71044921875,
+											"top": 809,
+											"width": 324.63037109375,
 											"height": 13
 										}
 									],
@@ -248,8 +265,8 @@
 									"parentStyle": true,
 									"left": 1040,
 									"top": 639,
-									"width": 318.71044921875,
-									"height": 173
+									"width": 334.63037109375,
+									"height": 188
 								}
 							],
 							"fillColor": "$cyan4",
@@ -257,8 +274,8 @@
 							"parentStyle": false,
 							"left": 1040,
 							"top": 616,
-							"width": 318.71044921875,
-							"height": 208,
+							"width": 334.63037109375,
+							"height": 216,
 							"nameLabel": {
 								"$ref": "atelys-er-6"
 							},
@@ -541,7 +558,7 @@
 									"parentStyle": true,
 									"left": 1488,
 									"top": 413,
-									"width": 341.0732421875,
+									"width": 408.27587890625,
 									"height": 13,
 									"text": "WORKSHOP"
 								},
@@ -569,7 +586,7 @@
 											"parentStyle": true,
 											"left": 1493,
 											"top": 436,
-											"width": 331.0732421875,
+											"width": 398.27587890625,
 											"height": 13
 										},
 										{
@@ -586,7 +603,7 @@
 											"parentStyle": true,
 											"left": 1493,
 											"top": 451,
-											"width": 331.0732421875,
+											"width": 398.27587890625,
 											"height": 13
 										},
 										{
@@ -603,7 +620,7 @@
 											"parentStyle": true,
 											"left": 1493,
 											"top": 466,
-											"width": 331.0732421875,
+											"width": 398.27587890625,
 											"height": 13
 										},
 										{
@@ -621,7 +638,7 @@
 											"parentStyle": true,
 											"left": 1922,
 											"top": 865,
-											"width": 331.0732421875,
+											"width": 398.27587890625,
 											"height": 13
 										},
 										{
@@ -638,7 +655,7 @@
 											"parentStyle": true,
 											"left": 1493,
 											"top": 481,
-											"width": 331.0732421875,
+											"width": 398.27587890625,
 											"height": 13
 										},
 										{
@@ -655,7 +672,7 @@
 											"parentStyle": true,
 											"left": 1493,
 											"top": 496,
-											"width": 331.0732421875,
+											"width": 398.27587890625,
 											"height": 13
 										},
 										{
@@ -672,7 +689,7 @@
 											"parentStyle": true,
 											"left": 1493,
 											"top": 511,
-											"width": 331.0732421875,
+											"width": 398.27587890625,
 											"height": 13
 										},
 										{
@@ -689,7 +706,7 @@
 											"parentStyle": true,
 											"left": 1493,
 											"top": 526,
-											"width": 331.0732421875,
+											"width": 398.27587890625,
 											"height": 13
 										}
 									],
@@ -698,7 +715,7 @@
 									"parentStyle": true,
 									"left": 1488,
 									"top": 431,
-									"width": 341.0732421875,
+									"width": 408.27587890625,
 									"height": 113
 								}
 							],
@@ -707,7 +724,7 @@
 							"parentStyle": false,
 							"left": 1488,
 							"top": 408,
-							"width": 341.0732421875,
+							"width": 408.27587890625,
 							"height": 136,
 							"nameLabel": {
 								"$ref": "atelys-er-46"
@@ -2590,7 +2607,7 @@
 									"parentStyle": true,
 									"left": 144,
 									"top": 1181,
-									"width": 318,
+									"width": 346.189453125,
 									"height": 13,
 									"text": "TECHNICAL_LOG_ENTRY"
 								},
@@ -2618,7 +2635,7 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 1204,
-											"width": 308,
+											"width": 336.189453125,
 											"height": 13
 										},
 										{
@@ -2635,7 +2652,7 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 1219,
-											"width": 308,
+											"width": 336.189453125,
 											"height": 13
 										},
 										{
@@ -2652,7 +2669,7 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 1234,
-											"width": 308,
+											"width": 336.189453125,
 											"height": 13
 										},
 										{
@@ -2669,7 +2686,7 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 1249,
-											"width": 308,
+											"width": 336.189453125,
 											"height": 13
 										},
 										{
@@ -2686,7 +2703,7 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 1264,
-											"width": 308,
+											"width": 336.189453125,
 											"height": 13
 										}
 									],
@@ -2695,7 +2712,7 @@
 									"parentStyle": true,
 									"left": 144,
 									"top": 1199,
-									"width": 318,
+									"width": 346.189453125,
 									"height": 83
 								}
 							],
@@ -2704,7 +2721,7 @@
 							"parentStyle": false,
 							"left": 144,
 							"top": 1176,
-							"width": 318,
+							"width": 346.189453125,
 							"height": 135,
 							"nameLabel": {
 								"$ref": "atelys-er-244"
@@ -2894,7 +2911,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1156,
-									"top": 988,
+									"top": 992,
 									"width": 55.63720703125,
 									"height": 13,
 									"alpha": 1.8490954613831925,
@@ -2913,7 +2930,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1191,
-									"top": 843,
+									"top": 851,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 30,
@@ -2949,7 +2966,7 @@
 								"$ref": "atelys-er-5"
 							},
 							"lineStyle": 2,
-							"points": "1176:824;1176:1168",
+							"points": "1176:832;1176:1168",
 							"nameLabel": {
 								"$ref": "AAAAAAGiTVQ927GYK5k="
 							},
@@ -3273,7 +3290,7 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1854,
+									"left": 1921,
 									"top": 443,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -3293,7 +3310,7 @@
 								"$ref": "atelys-er-45"
 							},
 							"lineStyle": 2,
-							"points": "1829:464;2024:464;2024:656",
+							"points": "1896:464;2024:464;2024:656",
 							"nameLabel": {
 								"$ref": "AAAAAAGiTX4L8bKP3MI="
 							},
@@ -3705,7 +3722,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1073,
-									"top": 843,
+									"top": 851,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -3723,7 +3740,7 @@
 								"$ref": "atelys-er-25"
 							},
 							"lineStyle": 2,
-							"points": "926:1072;1088:1072;1088:824",
+							"points": "926:1072;1088:1072;1088:832",
 							"nameLabel": {
 								"$ref": "AAAAAAGiTYy7rbMFFW8="
 							},
@@ -3772,7 +3789,7 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1384,
+									"left": 1400,
 									"top": 619,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -3809,7 +3826,7 @@
 								"$ref": "atelys-er-5"
 							},
 							"lineStyle": 2,
-							"points": "1359:640;1424:640;1424:472;1488:472",
+							"points": "1375:640;1424:640;1424:472;1488:472",
 							"nameLabel": {
 								"$ref": "AAAAAAGiTZm+qbNHgkM="
 							},
@@ -3945,7 +3962,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1343,
-									"top": 843,
+									"top": 851,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 30,
@@ -3981,7 +3998,7 @@
 								"$ref": "atelys-er-5"
 							},
 							"lineStyle": 2,
-							"points": "1328:824;1328:1219;1416:1219",
+							"points": "1328:832;1328:1219;1416:1219",
 							"nameLabel": {
 								"$ref": "AAAAAAGiTaLs17OLvlU="
 							},
@@ -4437,7 +4454,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1421,
+									"left": 1429,
 									"top": 704,
 									"width": 28.18994140625,
 									"height": 13,
@@ -4456,7 +4473,7 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1384,
+									"left": 1400,
 									"top": 704,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -4493,7 +4510,7 @@
 								"$ref": "atelys-er-5"
 							},
 							"lineStyle": 2,
-							"points": "1359:725;1512:725",
+							"points": "1375:725;1512:725",
 							"nameLabel": {
 								"$ref": "AAAAAAGiUBJqE+2Zjq0="
 							},
@@ -6168,7 +6185,8 @@
 							"name": "user_id",
 							"type": "CHAR",
 							"length": "8",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6198,7 +6216,8 @@
 							},
 							"name": "user_email",
 							"type": "VARCHAR",
-							"length": "80"
+							"length": "80",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6208,7 +6227,8 @@
 							},
 							"name": "user_phone_number",
 							"type": "CHAR",
-							"length": "10"
+							"length": "10",
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6245,7 +6265,8 @@
 								"$ref": "atelys-er-4"
 							},
 							"name": "user_account_status",
-							"length": "ENUM"
+							"documentation": "Status: 'inactive_membership', 'active_membership', 'disabled', 'closed'\n",
+							"type": "ENUM"
 						},
 						{
 							"_type": "ERDColumn",
@@ -6258,13 +6279,23 @@
 						},
 						{
 							"_type": "ERDColumn",
+							"_id": "AAAAAAGiWfvICyyQbNE=",
+							"_parent": {
+								"$ref": "atelys-er-4"
+							},
+							"name": "user_profile_picture_file_name",
+							"type": "VARCHAR",
+							"length": "80",
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
 							"_id": "AAAAAAGiVjF1AGW2Slw=",
 							"_parent": {
 								"$ref": "atelys-er-4"
 							},
 							"name": "user_id_role",
-							"type": "CHAR",
-							"length": "8",
+							"type": "SMALLINT",
 							"foreignKey": true
 						}
 					]
@@ -6315,7 +6346,8 @@
 							},
 							"name": "role_id",
 							"type": "SMALLINT",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6325,7 +6357,8 @@
 							},
 							"name": "role_name",
 							"type": "VARCHAR",
-							"length": "20"
+							"length": "20",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6355,7 +6388,8 @@
 							"name": "membership_id",
 							"type": "CHAR",
 							"length": "8",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6474,7 +6508,8 @@
 							},
 							"name": "workshop_id",
 							"type": "SMALLINT",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6484,7 +6519,8 @@
 							},
 							"name": "workshop_name",
 							"type": "VARCHAR",
-							"length": "30"
+							"length": "30",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6511,7 +6547,8 @@
 							},
 							"name": "workshop_budget",
 							"type": "INTEGER",
-							"length": 0
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6519,9 +6556,10 @@
 							"_parent": {
 								"$ref": "atelys-er-44"
 							},
-							"name": "workshop_background_picture",
+							"name": "workshop_background_picture_file_name",
 							"type": "VARCHAR",
-							"length": "40"
+							"length": "40",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6677,7 +6715,8 @@
 							},
 							"name": "machine_id",
 							"type": "SMALLINT",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6715,7 +6754,8 @@
 								"$ref": "atelys-er-56"
 							},
 							"name": "machine_status",
-							"length": "ENUM"
+							"documentation": "Status: \"available\", \"unavailable\", \"maintenance\", \"out_of_service\"\n",
+							"type": "ENUM"
 						},
 						{
 							"_type": "ERDColumn",
@@ -6725,7 +6765,8 @@
 							},
 							"name": "machine_picture_file_name",
 							"type": "VARCHAR",
-							"length": "40"
+							"length": "40",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6757,7 +6798,8 @@
 							"name": "unavailability_id",
 							"type": "INTEGER",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6819,7 +6861,8 @@
 							"name": "slot_id",
 							"type": "INTEGER",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6847,8 +6890,9 @@
 							"_parent": {
 								"$ref": "atelys-er-96"
 							},
-							"name": "slot_status",
-							"length": "ENUM"
+							"name": "slot_is_active",
+							"type": "BOOLEAN",
+							"length": 0
 						},
 						{
 							"_type": "ERDColumn",
@@ -6920,7 +6964,8 @@
 							"name": "equipment_id",
 							"type": "INTEGER",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6958,7 +7003,8 @@
 								"$ref": "atelys-er-118"
 							},
 							"name": "equipment_condition",
-							"length": "ENUM"
+							"documentation": "Condition: \"new\", \"good\", \"worn\", \"damaged\", \"broken\"\n",
+							"type": "ENUM"
 						},
 						{
 							"_type": "ERDColumn",
@@ -6967,7 +7013,8 @@
 								"$ref": "atelys-er-118"
 							},
 							"name": "equipment_status",
-							"length": "ENUM"
+							"documentation": "Status: \"available\", \"loaned\", \"maintenance\", \"out_of_service\"",
+							"type": "ENUM"
 						},
 						{
 							"_type": "ERDColumn",
@@ -6977,7 +7024,8 @@
 							},
 							"name": "equipment_picture_file_name",
 							"type": "VARCHAR",
-							"length": "80"
+							"length": "80",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -6999,7 +7047,7 @@
 						"$ref": "atelys-er-2"
 					},
 					"name": "LOAN",
-					"documentation": "add a specific id at next stage to represent le fact that the same user can request the same equipment multiple times\n\n",
+					"documentation": "\n\n",
 					"columns": [
 						{
 							"_type": "ERDColumn",
@@ -7010,7 +7058,8 @@
 							"name": "loan_id",
 							"type": "INTEGER",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7019,7 +7068,8 @@
 								"$ref": "atelys-er-134"
 							},
 							"name": "loan_status",
-							"length": "ENUM"
+							"documentation": "Status: \"pending\", \"accepted\", \"loaned\", \"refused\", \"cancelled\", \"returned\"\n",
+							"type": "ENUM"
 						},
 						{
 							"_type": "ERDColumn",
@@ -7039,7 +7089,8 @@
 							},
 							"name": "loan_refusal_reason",
 							"type": "TEXT",
-							"length": 0
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7049,7 +7100,8 @@
 							},
 							"name": "loan_loaned_at",
 							"type": "DATETIME",
-							"length": 0
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7059,7 +7111,8 @@
 							},
 							"name": "loan_cancelled_at",
 							"type": "DATETIME",
-							"length": 0
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7069,7 +7122,8 @@
 							},
 							"name": "loan_due_date",
 							"type": "DATE",
-							"length": 0
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7079,7 +7133,8 @@
 							},
 							"name": "loan_returned_at",
 							"type": "DATE",
-							"length": 0
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7089,7 +7144,8 @@
 							},
 							"name": "loan_checkout_condition",
 							"type": "TEXT",
-							"length": 0
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7099,7 +7155,8 @@
 							},
 							"name": "loan_return_condition",
 							"type": "TEXT",
-							"length": 0
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7108,7 +7165,10 @@
 								"$ref": "atelys-er-134"
 							},
 							"name": "loan_deposit_status",
-							"length": "ENUM"
+							"documentation": "Status: \"received\", \"not_received\", \"returned\"\n\n",
+							"type": "ENUM",
+							"length": 0,
+							"nullable": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7219,7 +7279,8 @@
 							},
 							"name": "project_id",
 							"type": "INTEGER",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7247,7 +7308,8 @@
 								"$ref": "atelys-er-168"
 							},
 							"name": "project_status",
-							"length": "ENUM"
+							"documentation": "Status: \"in_progress\", \"completed\"",
+							"type": "ENUM"
 						},
 						{
 							"_type": "ERDColumn",
@@ -7309,7 +7371,8 @@
 							},
 							"name": "picture_file_name",
 							"type": "VARCHAR",
-							"length": "80"
+							"length": "80",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7409,7 +7472,8 @@
 							"name": "purchase_id",
 							"type": "CHAR",
 							"length": "8",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7428,7 +7492,8 @@
 								"$ref": "atelys-er-192"
 							},
 							"name": "purchase_type",
-							"length": "ENUM"
+							"documentation": "Type: \"consumables\", \"materials\", \"equipment\"\n\n",
+							"type": "ENUM"
 						},
 						{
 							"_type": "ERDColumn",
@@ -7458,7 +7523,8 @@
 							},
 							"name": "purchase_quote_file_name",
 							"type": "VARCHAR",
-							"length": "80"
+							"length": "80",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7467,7 +7533,9 @@
 								"$ref": "atelys-er-192"
 							},
 							"name": "purchase_status",
-							"length": "ENUM"
+							"documentation": "Status: \"pending_supervisor\", \"pending_manager\", \"accepted\", \"refused\", \"ordered\", \"received\", \"cancelled\"",
+							"type": "ENUM",
+							"length": 0
 						},
 						{
 							"_type": "ERDColumn",
@@ -7606,7 +7674,8 @@
 							},
 							"name": "notification_id",
 							"type": "INTEGER",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7615,7 +7684,9 @@
 								"$ref": "atelys-er-228"
 							},
 							"name": "notification_event_type",
-							"length": "ENUM"
+							"documentation": "Event type: \"purchase_pending_supervisor\", \"purchase_pending_manager\", \"purchase_accepted\", \"purchase_refused\", \"loan_pending\", \"loan_accepted\", \"loan_refused\", \"membership_expired\", \"purchase_reminder\", \"loan_reminder\", \"loan_overdue\", \"reservation_confirmed\", \"reservation_cancelled\", \"reservation_partially_cancelled\"",
+							"type": "ENUM",
+							"length": 0
 						},
 						{
 							"_type": "ERDColumn",
@@ -7673,7 +7744,8 @@
 							},
 							"name": "technical_log_entry_id",
 							"type": "INTEGER",
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7690,7 +7762,10 @@
 							"_parent": {
 								"$ref": "atelys-er-242"
 							},
-							"name": "technical_log_entry_severity"
+							"name": "technical_log_entry_severity",
+							"documentation": "Severity: \"trace\", \"debug\", \"info\", \"warn\", \"error\"\n",
+							"type": "ENUM",
+							"length": 0
 						},
 						{
 							"_type": "ERDColumn",
@@ -7698,7 +7773,9 @@
 							"_parent": {
 								"$ref": "atelys-er-242"
 							},
-							"name": "technical_log_entry_source"
+							"name": "technical_log_entry_source",
+							"type": "VARCHAR",
+							"length": "255"
 						},
 						{
 							"_type": "ERDColumn",
@@ -7728,7 +7805,8 @@
 							"name": "internal_note_id",
 							"type": "INTEGER",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7801,7 +7879,8 @@
 							"name": "validation_stage_id",
 							"type": "INTEGER",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -7828,8 +7907,9 @@
 							"_parent": {
 								"$ref": "AAAAAAGiT9zRJuyuckE="
 							},
-							"name": "validation_stage_decision",
-							"length": "ENUM"
+							"name": "validation_stage_is_accepted",
+							"type": "BOOLEAN",
+							"length": 0
 						},
 						{
 							"_type": "ERDColumn",
@@ -7922,7 +8002,8 @@
 							"name": "reservation_id",
 							"type": "INTEGER",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -8015,7 +8096,8 @@
 							"name": "category_id",
 							"type": "SMALLINT",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -8025,7 +8107,8 @@
 							},
 							"name": "category_name",
 							"type": "VARCHAR",
-							"length": "40"
+							"length": "40",
+							"unique": true
 						}
 					]
 				},
@@ -8076,7 +8159,8 @@
 							"name": "material_id",
 							"type": "SMALLINT",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -8086,7 +8170,8 @@
 							},
 							"name": "material_name",
 							"type": "VARCHAR",
-							"length": "40"
+							"length": "40",
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -8118,7 +8203,8 @@
 							"type": "SMALLINT",
 							"length": 0,
 							"primaryKey": true,
-							"foreignKey": true
+							"foreignKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -8181,7 +8267,8 @@
 							"name": "schedule_id",
 							"type": "SMALLINT",
 							"length": 0,
-							"primaryKey": true
+							"primaryKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -8233,7 +8320,8 @@
 							"type": "SMALLINT",
 							"length": 0,
 							"primaryKey": true,
-							"foreignKey": true
+							"foreignKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -8245,7 +8333,8 @@
 							"type": "SMALLINT",
 							"length": 0,
 							"primaryKey": true,
-							"foreignKey": true
+							"foreignKey": true,
+							"unique": true
 						},
 						{
 							"_type": "ERDColumn",
@@ -8254,7 +8343,9 @@
 								"$ref": "AAAAAAGiVieAlGUETKE="
 							},
 							"name": "access_mode",
-							"length": "ENUM"
+							"documentation": "Access mode: \"closed\", \"self_service\", \"reservation_only\"\n",
+							"type": "ENUM",
+							"length": 0
 						}
 					]
 				}
