@@ -8945,6 +8945,7 @@
 							}
 						}
 					],
+					"documentation": "equipment_type ex: \"visseuse\", \"sert-joint\", \"scie_circulaire\" etc..",
 					"columns": [
 						{
 							"_type": "ERDColumn",
