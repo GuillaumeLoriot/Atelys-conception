@@ -1320,23 +1320,6 @@
 										},
 										{
 											"_type": "ERDColumnView",
-											"_id": "AAAAAAGiWvC+lC39oZ0=",
-											"_parent": {
-												"$ref": "atelys-er-121"
-											},
-											"model": {
-												"$ref": "AAAAAAGiWvC+ki36sOc="
-											},
-											"fillColor": "$orange3",
-											"font": "Arial;13;0",
-											"parentStyle": true,
-											"left": 309,
-											"top": 1066,
-											"width": 350,
-											"height": 13
-										},
-										{
-											"_type": "ERDColumnView",
 											"_id": "atelys-er-129",
 											"_parent": {
 												"$ref": "atelys-er-121"
@@ -1348,7 +1331,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 309,
-											"top": 1081,
+											"top": 1066,
 											"width": 350,
 											"height": 13
 										},
@@ -1365,7 +1348,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 309,
-											"top": 1096,
+											"top": 1081,
 											"width": 350,
 											"height": 13
 										},
@@ -1382,7 +1365,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 309,
-											"top": 1111,
+											"top": 1096,
 											"width": 350,
 											"height": 13
 										},
@@ -1399,7 +1382,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 309,
-											"top": 1126,
+											"top": 1111,
 											"width": 350,
 											"height": 13
 										},
@@ -1416,7 +1399,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 309,
-											"top": 1141,
+											"top": 1126,
 											"width": 350,
 											"height": 13
 										},
@@ -1433,7 +1416,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 309,
-											"top": 1156,
+											"top": 1141,
 											"width": 350,
 											"height": 13
 										}
@@ -1444,7 +1427,7 @@
 									"left": 304,
 									"top": 1031,
 									"width": 360,
-									"height": 143
+									"height": 128
 								}
 							],
 							"fillColor": "$orange3",
@@ -4629,8 +4612,8 @@
 									"fillColor": "$orange3",
 									"font": "Arial;13;1",
 									"parentStyle": true,
-									"left": 312,
-									"top": 1333,
+									"left": 320,
+									"top": 1469,
 									"width": 304,
 									"height": 13,
 									"text": "CATEGORY"
@@ -4657,8 +4640,8 @@
 											"fillColor": "$orange3",
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 317,
-											"top": 1356,
+											"left": 325,
+											"top": 1492,
 											"width": 294,
 											"height": 13
 										},
@@ -4674,8 +4657,8 @@
 											"fillColor": "$orange3",
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 317,
-											"top": 1371,
+											"left": 325,
+											"top": 1507,
 											"width": 294,
 											"height": 13
 										}
@@ -4683,8 +4666,8 @@
 									"fillColor": "$orange3",
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 312,
-									"top": 1351,
+									"left": 320,
+									"top": 1487,
 									"width": 304,
 									"height": 38
 								}
@@ -4692,8 +4675,8 @@
 							"fillColor": "$orange3",
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 312,
-							"top": 1328,
+							"left": 320,
+							"top": 1464,
 							"width": 304,
 							"height": 96,
 							"nameLabel": {
@@ -4701,92 +4684,6 @@
 							},
 							"columnCompartment": {
 								"$ref": "AAAAAAGiUC8UmO38epM="
-							}
-						},
-						{
-							"_type": "ERDRelationshipView",
-							"_id": "AAAAAAGiUDHpLe4qQYI=",
-							"_parent": {
-								"$ref": "atelys-er-3"
-							},
-							"model": {
-								"$ref": "AAAAAAGiUDHpLe4muHg="
-							},
-							"subViews": [
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGiUDHpLe4rxlg=",
-									"_parent": {
-										"$ref": "AAAAAAGiUDHpLe4qQYI="
-									},
-									"visible": false,
-									"font": "Arial;13;0",
-									"parentStyle": false,
-									"left": 422,
-									"top": 1257,
-									"width": 39.0380859375,
-									"height": 13,
-									"alpha": 1.5707963267948966,
-									"distance": 15,
-									"hostEdge": {
-										"$ref": "AAAAAAGiUDHpLe4qQYI="
-									},
-									"edgePosition": 1
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGiUDHpLe4sGt0=",
-									"_parent": {
-										"$ref": "AAAAAAGiUDHpLe4qQYI="
-									},
-									"font": "Arial;13;0",
-									"parentStyle": false,
-									"left": 441,
-									"top": 1296,
-									"height": 13,
-									"alpha": 0.5235987755982988,
-									"distance": 30,
-									"hostEdge": {
-										"$ref": "AAAAAAGiUDHpLe4qQYI="
-									},
-									"edgePosition": 2
-								},
-								{
-									"_type": "EdgeLabelView",
-									"_id": "AAAAAAGiUDHpLe4tfwM=",
-									"_parent": {
-										"$ref": "AAAAAAGiUDHpLe4qQYI="
-									},
-									"font": "Arial;13;0",
-									"parentStyle": false,
-									"left": 441,
-									"top": 1219,
-									"height": 13,
-									"alpha": -0.5235987755982988,
-									"distance": 30,
-									"hostEdge": {
-										"$ref": "AAAAAAGiUDHpLe4qQYI="
-									}
-								}
-							],
-							"font": "Arial;13;0",
-							"parentStyle": false,
-							"head": {
-								"$ref": "atelys-er-119"
-							},
-							"tail": {
-								"$ref": "AAAAAAGiUC8UmO36ap8="
-							},
-							"lineStyle": 2,
-							"points": "456:1328;456:1200",
-							"nameLabel": {
-								"$ref": "AAAAAAGiUDHpLe4rxlg="
-							},
-							"tailNameLabel": {
-								"$ref": "AAAAAAGiUDHpLe4sGt0="
-							},
-							"headNameLabel": {
-								"$ref": "AAAAAAGiUDHpLe4tfwM="
 							}
 						},
 						{
@@ -7701,6 +7598,286 @@
 							"headNameLabel": {
 								"$ref": "AAAAAAGiYCV1CPRxYZg="
 							}
+						},
+						{
+							"_type": "ERDEntityView",
+							"_id": "AAAAAAGiYNRQT/uPIRk=",
+							"_parent": {
+								"$ref": "atelys-er-3"
+							},
+							"model": {
+								"$ref": "AAAAAAGiYNRQT/uNj7A="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGiYNRQT/uQ2vU=",
+									"_parent": {
+										"$ref": "AAAAAAGiYNRQT/uPIRk="
+									},
+									"fillColor": "$orange3",
+									"font": "Arial;13;1",
+									"parentStyle": true,
+									"left": 320,
+									"top": 1285,
+									"width": 315.0986328125,
+									"height": 13,
+									"text": "EQUIPMENT_TYPE"
+								},
+								{
+									"_type": "ERDColumnCompartmentView",
+									"_id": "AAAAAAGiYNRQT/uRDbQ=",
+									"_parent": {
+										"$ref": "AAAAAAGiYNRQT/uPIRk="
+									},
+									"model": {
+										"$ref": "AAAAAAGiYNRQT/uNj7A="
+									},
+									"subViews": [
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiYNTVGvucs+U=",
+											"_parent": {
+												"$ref": "AAAAAAGiYNRQT/uRDbQ="
+											},
+											"model": {
+												"$ref": "AAAAAAGiYNTVF/uZ0M4="
+											},
+											"fillColor": "$orange3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 325,
+											"top": 1308,
+											"width": 305.0986328125,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiYNVaY/uo4N0=",
+											"_parent": {
+												"$ref": "AAAAAAGiYNRQT/uRDbQ="
+											},
+											"model": {
+												"$ref": "AAAAAAGiYNVaX/ul48w="
+											},
+											"fillColor": "$orange3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 325,
+											"top": 1323,
+											"width": 305.0986328125,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
+											"_id": "AAAAAAGiYOCQMPvohvA=",
+											"_parent": {
+												"$ref": "AAAAAAGiYNRQT/uRDbQ="
+											},
+											"model": {
+												"$ref": "AAAAAAGiYOCQLPvl/T0="
+											},
+											"fillColor": "$orange3",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 325,
+											"top": 1338,
+											"width": 305.0986328125,
+											"height": 13
+										}
+									],
+									"fillColor": "$orange3",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 320,
+									"top": 1303,
+									"width": 315.0986328125,
+									"height": 53
+								}
+							],
+							"fillColor": "$orange3",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 320,
+							"top": 1280,
+							"width": 315.0986328125,
+							"height": 88,
+							"nameLabel": {
+								"$ref": "AAAAAAGiYNRQT/uQ2vU="
+							},
+							"columnCompartment": {
+								"$ref": "AAAAAAGiYNRQT/uRDbQ="
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "AAAAAAGiYN0vPfvLY7c=",
+							"_parent": {
+								"$ref": "atelys-er-3"
+							},
+							"model": {
+								"$ref": "AAAAAAGiYN0vPfvHja4="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiYN0vPfvM9uY=",
+									"_parent": {
+										"$ref": "AAAAAAGiYN0vPfvLY7c="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 466,
+									"top": 1233,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiYN0vPfvLY7c="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiYN0vPfvNn14=",
+									"_parent": {
+										"$ref": "AAAAAAGiYN0vPfvLY7c="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 466,
+									"top": 1248,
+									"height": 13,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "AAAAAAGiYN0vPfvLY7c="
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiYN0vPfvOIQ0=",
+									"_parent": {
+										"$ref": "AAAAAAGiYN0vPfvLY7c="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 466,
+									"top": 1219,
+									"height": 13,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "AAAAAAGiYN0vPfvLY7c="
+									}
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "atelys-er-119"
+							},
+							"tail": {
+								"$ref": "AAAAAAGiYNRQT/uPIRk="
+							},
+							"lineStyle": 2,
+							"points": "481:1280;481:1200",
+							"nameLabel": {
+								"$ref": "AAAAAAGiYN0vPfvM9uY="
+							},
+							"tailNameLabel": {
+								"$ref": "AAAAAAGiYN0vPfvNn14="
+							},
+							"headNameLabel": {
+								"$ref": "AAAAAAGiYN0vPfvOIQ0="
+							}
+						},
+						{
+							"_type": "ERDRelationshipView",
+							"_id": "AAAAAAGiYN1FJfvZxd8=",
+							"_parent": {
+								"$ref": "atelys-er-3"
+							},
+							"model": {
+								"$ref": "AAAAAAGiYN1FJfvVcMA="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiYN1FJfva8w4=",
+									"_parent": {
+										"$ref": "AAAAAAGiYN1FJfvZxd8="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 460,
+									"top": 1409,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "AAAAAAGiYN1FJfvZxd8="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiYN1FJfvbqMY=",
+									"_parent": {
+										"$ref": "AAAAAAGiYN1FJfvZxd8="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 460,
+									"top": 1432,
+									"height": 13,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "AAAAAAGiYN1FJfvZxd8="
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "AAAAAAGiYN1FJfvczO4=",
+									"_parent": {
+										"$ref": "AAAAAAGiYN1FJfvZxd8="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 460,
+									"top": 1387,
+									"height": 13,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "AAAAAAGiYN1FJfvZxd8="
+									}
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "AAAAAAGiYNRQT/uPIRk="
+							},
+							"tail": {
+								"$ref": "AAAAAAGiUC8UmO36ap8="
+							},
+							"lineStyle": 2,
+							"points": "475:1464;475:1368",
+							"nameLabel": {
+								"$ref": "AAAAAAGiYN1FJfva8w4="
+							},
+							"tailNameLabel": {
+								"$ref": "AAAAAAGiYN1FJfvbqMY="
+							},
+							"headNameLabel": {
+								"$ref": "AAAAAAGiYN1FJfvczO4="
+							}
 						}
 					]
 				},
@@ -8945,7 +9122,6 @@
 							}
 						}
 					],
-					"documentation": "equipment_type ex: \"visseuse\", \"sert-joint\", \"scie_circulaire\" etc..",
 					"columns": [
 						{
 							"_type": "ERDColumn",
@@ -8966,16 +9142,6 @@
 								"$ref": "atelys-er-118"
 							},
 							"name": "equipment_name",
-							"type": "VARCHAR",
-							"length": "50"
-						},
-						{
-							"_type": "ERDColumn",
-							"_id": "AAAAAAGiWvC+ki36sOc=",
-							"_parent": {
-								"$ref": "atelys-er-118"
-							},
-							"name": "equipment_type",
 							"type": "VARCHAR",
 							"length": "50"
 						},
@@ -9026,7 +9192,7 @@
 							"_parent": {
 								"$ref": "atelys-er-118"
 							},
-							"name": "equipment_id_category",
+							"name": "equipment_id_type",
 							"type": "SMALLINT",
 							"length": 0,
 							"foreignKey": true
@@ -10111,15 +10277,15 @@
 					"ownedElements": [
 						{
 							"_type": "ERDRelationship",
-							"_id": "AAAAAAGiUDHpLe4muHg=",
+							"_id": "AAAAAAGiYN1FJfvVcMA=",
 							"_parent": {
 								"$ref": "AAAAAAGiUC8UmO34hV8="
 							},
 							"end1": {
 								"_type": "ERDRelationshipEnd",
-								"_id": "AAAAAAGiUDHpLe4nm0s=",
+								"_id": "AAAAAAGiYN1FJfvWwkA=",
 								"_parent": {
-									"$ref": "AAAAAAGiUDHpLe4muHg="
+									"$ref": "AAAAAAGiYN1FJfvVcMA="
 								},
 								"reference": {
 									"$ref": "AAAAAAGiUC8UmO34hV8="
@@ -10127,17 +10293,18 @@
 							},
 							"end2": {
 								"_type": "ERDRelationshipEnd",
-								"_id": "AAAAAAGiUDHpLe4o5DI=",
+								"_id": "AAAAAAGiYN1FJfvXlrI=",
 								"_parent": {
-									"$ref": "AAAAAAGiUDHpLe4muHg="
+									"$ref": "AAAAAAGiYN1FJfvVcMA="
 								},
 								"reference": {
-									"$ref": "atelys-er-118"
+									"$ref": "AAAAAAGiYNRQT/uNj7A="
 								},
 								"cardinality": "0..*"
 							}
 						}
 					],
+					"documentation": "Exemples : \"Coupe et découpe\", \"Perçage et vissage\", \"Ponçage et finition\", \"Mesure et traçage\", \"Serrage et maintien\", \"Assemblage et fixation\", \"Soudage et brasage\", \"Mesure électrique\", \"Application et peinture\", \"Nettoyage et entretien\", \"Manutention\", \"Protection individuelle\".\n",
 					"columns": [
 						{
 							"_type": "ERDColumn",
@@ -10858,6 +11025,80 @@
 							"type": "VARCHAR",
 							"length": "40",
 							"unique": true
+						}
+					]
+				},
+				{
+					"_type": "ERDEntity",
+					"_id": "AAAAAAGiYNRQT/uNj7A=",
+					"_parent": {
+						"$ref": "atelys-er-2"
+					},
+					"name": "EQUIPMENT_TYPE",
+					"ownedElements": [
+						{
+							"_type": "ERDRelationship",
+							"_id": "AAAAAAGiYN0vPfvHja4=",
+							"_parent": {
+								"$ref": "AAAAAAGiYNRQT/uNj7A="
+							},
+							"end1": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "AAAAAAGiYN0vPfvITR0=",
+								"_parent": {
+									"$ref": "AAAAAAGiYN0vPfvHja4="
+								},
+								"reference": {
+									"$ref": "AAAAAAGiYNRQT/uNj7A="
+								}
+							},
+							"end2": {
+								"_type": "ERDRelationshipEnd",
+								"_id": "AAAAAAGiYN0vPfvJsUU=",
+								"_parent": {
+									"$ref": "AAAAAAGiYN0vPfvHja4="
+								},
+								"reference": {
+									"$ref": "atelys-er-118"
+								},
+								"cardinality": "0..*"
+							}
+						}
+					],
+					"documentation": "Exemples : \"Scie manuelle\", \"Scie circulaire\", \"Scie sauteuse\", \"Perceuse\", \"Visseuse\", \"Perforateur\", \"Ponceuse\", \"Meuleuse\", \"Rabot\", \"Pied à coulisse\", \"Équerre\", \"Niveau\", \"Serre-joint\", \"Étau\", \"Marteau\", \"Riveteuse\", \"Fer à souder\", \"Multimètre\", \"Oscilloscope\", \"Pistolet à peinture\", \"Aspirateur\", \"Soufflette\", \"Diable\", \"Chariot\".\n",
+					"columns": [
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiYNTVF/uZ0M4=",
+							"_parent": {
+								"$ref": "AAAAAAGiYNRQT/uNj7A="
+							},
+							"name": "equipment_type_id",
+							"type": "SMALLINT",
+							"length": 0,
+							"primaryKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiYNVaX/ul48w=",
+							"_parent": {
+								"$ref": "AAAAAAGiYNRQT/uNj7A="
+							},
+							"name": "equipment_type_name",
+							"type": "VARCHAR",
+							"length": "50",
+							"unique": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAGiYOCQLPvl/T0=",
+							"_parent": {
+								"$ref": "AAAAAAGiYNRQT/uNj7A="
+							},
+							"name": "equipment_type_id_category",
+							"type": "SMALLINT",
+							"length": 0,
+							"foreignKey": true
 						}
 					]
 				}
